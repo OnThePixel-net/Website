@@ -34,7 +34,7 @@
     "clsx": "^2.1.1",
     "drizzle-orm": "^0.45.4",
     "gsap": "^3.15.1",
-    "lucide-react": "^1.91.0",
+    "lucide-react": "^1.92.0",
     "next": "^16.5.1",
     "next-auth": "^5.0.0-beta.32",
     "postgres": "^4.3.0",
@@ -50,7 +50,7 @@
     "@tailwindcss/postcss": "^4.3.5",
     "@types/eslint": "^9.6.1",
     "@types/node": "^26.6.12",
-    "@types/react": "^19.3.3",
+    "@types/react": "^19.3.4",
     "@types/react-dom": "^19.3.0",
     "@typescript-eslint/eslint-plugin": "^8.75.0",
     "@typescript-eslint/parser": "^8.75.0",
@@ -68,13 +68,13 @@
   },
   "overrides": {
     "esbuild": "^0.28.2",
-    "@types/react": "^19.3.3",
+    "@types/react": "^19.3.4",
     "@types/react-dom": "^19.3.0",
     "yargs": "17.7.2",
     "yargs-parser": "21.1.1",
     "eslint-visitor-keys": "3.4.3",
     "postcss": "^8.5.35",
     "ws": "^8.23.2",
-    "electron-to-chromium": "1.5.506"
+    "electron-to-chromium": "1.5.507"
   }
 }
