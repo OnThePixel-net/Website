@@ -34,8 +34,8 @@
     "clsx": "^2.1.1",
     "drizzle-orm": "^0.45.4",
     "gsap": "^3.15.1",
-    "lucide-react": "^1.92.0",
-    "next": "^16.5.1",
+    "lucide-react": "^1.93.0",
+    "next": "^16.5.2",
     "next-auth": "^5.0.0-beta.32",
     "postgres": "^4.3.0",
     "react": "^19.3.1",
@@ -57,7 +57,7 @@
     "autoprefixer": "^10.7.1",
     "drizzle-kit": "^0.31.11",
     "eslint": "^10.17.0",
-    "eslint-config-next": "^16.5.1",
+    "eslint-config-next": "^16.5.2",
     "eslint-plugin-drizzle": "^0.2.3",
     "postcss": "^8.5.35",
     "prettier": "^3.10.3",
@@ -75,6 +75,6 @@
     "eslint-visitor-keys": "3.4.3",
     "postcss": "^8.5.35",
     "ws": "^8.23.2",
-    "electron-to-chromium": "1.5.507"
+    "electron-to-chromium": "1.5.508"
   }
 }
